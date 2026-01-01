@@ -1,0 +1,7 @@
+{
+  "name": "attendance-system-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "@libsql/client": "^0.3.0"
+  }
+}
